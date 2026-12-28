@@ -18,3 +18,16 @@ a criação de repositórios e o controle de versões.
 - Git: controle de versões.
 - GitHub: publicação e armazenamento remoto do repositório.
 - Autograde: avaliação automatizada das atividades.
+## Exercício 1.2 - GitHub CLI
+
+Nesta atividade, utilizamos o GitHub CLI para interagir
+com o GitHub diretamente pelo terminal.
+
+### Comandos utilizados
+
+- gh --version: verifica a versão instalada do GitHub CLI.
+- gh auth status: verifica a autenticação da conta.
+- gh repo view: consulta informações do repositório.
+- gh pr create: cria uma solicitação de incorporação
+  de alterações (Pull Request).
+  
